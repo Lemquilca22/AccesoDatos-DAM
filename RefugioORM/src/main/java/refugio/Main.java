@@ -96,6 +96,7 @@ public class Main {
                 sf.inTransaction(session -> {
                     session.persist(new Mascota("Rollback", "Conejo", false));
                     throw new RuntimeException("Fallo intencionado para probar rollback");
+                    //Al detectar una excepción entonces deshace el Insert...
                 });
             } catch (RuntimeException e) {
                 System.out.println("Rollback OK: " + e.getMessage());
