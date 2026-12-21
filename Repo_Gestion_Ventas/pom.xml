@@ -21,6 +21,14 @@
             <artifactId>mysql-connector-j</artifactId>
             <version>9.1.0</version>
         </dependency>
+
+        <!-- JPA con Hibernate como implementación.
+             Trae por dependencia la API jakarta.persistence (JPA 3.2): @Entity, EntityManager, etc. -->
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>7.4.5.Final</version>
+        </dependency>
     </dependencies>
 
 </project>
